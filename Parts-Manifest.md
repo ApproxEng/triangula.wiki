@@ -7,6 +7,10 @@ Already had:
 * 1m length of aluminium box section
 * 3 x 1m length aluminium angle section
 * Several sheets of clear 3mm and 5mm acrylic for laser cutting
+* Arduino Nano r3 clones
+* Raspberry Pi(s) A+, B+, Bv2 etc
+* ATX based power supply for testing
+* LiPo battery from previous project along with charger
 
 ---
 
